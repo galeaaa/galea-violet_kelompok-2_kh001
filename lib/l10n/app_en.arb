@@ -1,0 +1,137 @@
+{
+  "@@locale": "en",
+  "appTitle": "Campus Portal",
+  "adminAppTitle": "Admin • Campus Portal",
+  "apiConsoleTitle": "REST API Console",
+  "tabUsers": "Users",
+  "tabAdmin": "Admin",
+  "tabApiLab": "API Lab",
+  "searchUserHint": "Search users by name, email, or city...",
+  "searchAdminHint": "Search admins by name, department, or...",
+  "dataCount": "{count} items",
+  "@dataCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "viewIdChip": "View #{id}",
+  "@viewIdChip": {
+    "placeholders": {
+      "id": {
+        "type": "int"
+      }
+    }
+  },
+  "userProfileTitle": "User Profile",
+  "adminProfileTitle": "Admin Profile",
+  "emailLabel": "Email",
+  "cityLabel": "City",
+  "departmentLabel": "Department",
+  "nameLabel": "Full Name",
+  "idLabel": "ID",
+  "addUserTitle": "Add User (#{id})",
+  "@addUserTitle": {
+    "placeholders": {
+      "id": {
+        "type": "int"
+      }
+    }
+  },
+  "editUserTitle": "Edit User (PUT)",
+  "saveButton": "Save",
+  "cancelButton": "Cancel",
+  "deleteButton": "Delete",
+  "editPutButton": "Edit (PUT)",
+  "patchDevButton": "PATCH (+Dev)",
+  "dangerZoneTitle": "Danger Zone",
+  "deleteUserButton": "Delete User (#{id})",
+  "@deleteUserButton": {
+    "placeholders": {
+      "id": {
+        "type": "int"
+      }
+    }
+  },
+  "deleteAdminButton": "Delete Admin (#{id})",
+  "@deleteAdminButton": {
+    "placeholders": {
+      "id": {
+        "type": "int"
+      }
+    }
+  },
+  "confirmDeleteTitle": "Confirm Delete",
+  "confirmDeleteUserMessage": "Are you sure you want to delete user #{id}?",
+  "@confirmDeleteUserMessage": {
+    "placeholders": {
+      "id": {
+        "type": "int"
+      }
+    }
+  },
+  "confirmDeleteAdminMessage": "Are you sure you want to delete admin #{id}?",
+  "@confirmDeleteAdminMessage": {
+    "placeholders": {
+      "id": {
+        "type": "int"
+      }
+    }
+  },
+  "userCreatedSuccess": "User #{id} successfully created",
+  "@userCreatedSuccess": {
+    "placeholders": {
+      "id": {
+        "type": "int"
+      }
+    }
+  },
+  "userUpdatedSuccess": "User #{id} successfully updated",
+  "@userUpdatedSuccess": {
+    "placeholders": {
+      "id": {
+        "type": "int"
+      }
+    }
+  },
+  "userPatchedSuccess": "User #{id} updated with '- Flutter Developer'",
+  "@userPatchedSuccess": {
+    "placeholders": {
+      "id": {
+        "type": "int"
+      }
+    }
+  },
+  "userDeletedSuccess": "User #{id} successfully deleted",
+  "@userDeletedSuccess": {
+    "placeholders": {
+      "id": {
+        "type": "int"
+      }
+    }
+  },
+  "adminDeletedSuccess": "Admin #{id} successfully deleted",
+  "@adminDeletedSuccess": {
+    "placeholders": {
+      "id": {
+        "type": "int"
+      }
+    }
+  },
+  "notFoundMessage": "Data #{id} not found",
+  "@notFoundMessage": {
+    "placeholders": {
+      "id": {
+        "type": "int"
+      }
+    }
+  },
+  "targetLabel": "Target",
+  "methodLabel": "HTTP Method",
+  "executeRequestButton": "Execute Request",
+  "responseViewerTitle": "JSON Response",
+  "appendFlutterDevLabel": "Append '- Flutter Developer'",
+  "emptyListMessage": "No data found",
+  "fieldRequired": "This field is required"
+}

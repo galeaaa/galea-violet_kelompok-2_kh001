@@ -1,0 +1,137 @@
+{
+  "@@locale": "id",
+  "appTitle": "Portal Kampus",
+  "adminAppTitle": "Admin • Portal Kampus",
+  "apiConsoleTitle": "Konsol REST API",
+  "tabUsers": "Pengguna",
+  "tabAdmin": "Admin",
+  "tabApiLab": "API Lab",
+  "searchUserHint": "Cari pengguna berdasarkan nama, email, atau kota...",
+  "searchAdminHint": "Cari admin berdasarkan nama, departemen, atau...",
+  "dataCount": "{count} data",
+  "@dataCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "viewIdChip": "Lihat #{id}",
+  "@viewIdChip": {
+    "placeholders": {
+      "id": {
+        "type": "int"
+      }
+    }
+  },
+  "userProfileTitle": "Profil Pengguna",
+  "adminProfileTitle": "Profil Admin",
+  "emailLabel": "Email",
+  "cityLabel": "Kota",
+  "departmentLabel": "Departemen",
+  "nameLabel": "Nama Lengkap",
+  "idLabel": "ID",
+  "addUserTitle": "Tambah Pengguna (#{id})",
+  "@addUserTitle": {
+    "placeholders": {
+      "id": {
+        "type": "int"
+      }
+    }
+  },
+  "editUserTitle": "Edit Pengguna (PUT)",
+  "saveButton": "Simpan",
+  "cancelButton": "Batal",
+  "deleteButton": "Hapus",
+  "editPutButton": "Edit (PUT)",
+  "patchDevButton": "PATCH (+Dev)",
+  "dangerZoneTitle": "Zona Hapus",
+  "deleteUserButton": "Hapus Pengguna (#{id})",
+  "@deleteUserButton": {
+    "placeholders": {
+      "id": {
+        "type": "int"
+      }
+    }
+  },
+  "deleteAdminButton": "Hapus Admin (#{id})",
+  "@deleteAdminButton": {
+    "placeholders": {
+      "id": {
+        "type": "int"
+      }
+    }
+  },
+  "confirmDeleteTitle": "Konfirmasi Hapus",
+  "confirmDeleteUserMessage": "Yakin ingin menghapus pengguna #{id}?",
+  "@confirmDeleteUserMessage": {
+    "placeholders": {
+      "id": {
+        "type": "int"
+      }
+    }
+  },
+  "confirmDeleteAdminMessage": "Yakin ingin menghapus admin #{id}?",
+  "@confirmDeleteAdminMessage": {
+    "placeholders": {
+      "id": {
+        "type": "int"
+      }
+    }
+  },
+  "userCreatedSuccess": "Pengguna #{id} berhasil ditambahkan",
+  "@userCreatedSuccess": {
+    "placeholders": {
+      "id": {
+        "type": "int"
+      }
+    }
+  },
+  "userUpdatedSuccess": "Pengguna #{id} berhasil diperbarui",
+  "@userUpdatedSuccess": {
+    "placeholders": {
+      "id": {
+        "type": "int"
+      }
+    }
+  },
+  "userPatchedSuccess": "Pengguna #{id} diperbarui dengan '- Flutter Developer'",
+  "@userPatchedSuccess": {
+    "placeholders": {
+      "id": {
+        "type": "int"
+      }
+    }
+  },
+  "userDeletedSuccess": "Pengguna #{id} berhasil dihapus",
+  "@userDeletedSuccess": {
+    "placeholders": {
+      "id": {
+        "type": "int"
+      }
+    }
+  },
+  "adminDeletedSuccess": "Admin #{id} berhasil dihapus",
+  "@adminDeletedSuccess": {
+    "placeholders": {
+      "id": {
+        "type": "int"
+      }
+    }
+  },
+  "notFoundMessage": "Data #{id} tidak ditemukan",
+  "@notFoundMessage": {
+    "placeholders": {
+      "id": {
+        "type": "int"
+      }
+    }
+  },
+  "targetLabel": "Target",
+  "methodLabel": "Metode HTTP",
+  "executeRequestButton": "Jalankan Request",
+  "responseViewerTitle": "Respons JSON",
+  "appendFlutterDevLabel": "Tambah '- Flutter Developer'",
+  "emptyListMessage": "Tidak ada data",
+  "fieldRequired": "Field wajib diisi"
+}
